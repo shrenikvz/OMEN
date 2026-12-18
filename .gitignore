@@ -1,0 +1,39 @@
+# Python
+**/__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+
+# Slurm job output and console logs.  A job without --output writes
+# slurm-<id>.out in the directory it was submitted from.
+*.out
+*.err
+logs/
+
+# OMEN paper pipeline
+#   local.env   machine-specific settings read by paper_results_reproduce/env.sh
+#   work/       the default workspace ($OMEN_WORK): results, cell lists, logs,
+#               environments, scratch files, regenerated tables and figures
+#   external/   checkouts of other repositories (BCNP)
+paper_results_reproduce/local.env
+work/
+external/
+
+# Lean build output
+.lake/
+
+# Empty plot directory that importing the SVI-DAG baseline creates in the current directory
+plots_svidag/
+
+# Editors and operating system
+.DS_Store
+.cursorrules
+.cursor/
+.claude/

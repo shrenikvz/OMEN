@@ -1,0 +1,106 @@
+{
+ "benchmark": "exact d=5",
+ "simulator": "nig linear, er_bern rho=0.3, raw data",
+ "cells": [
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 0
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 1
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 2
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 3
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 4
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 5
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 6
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 7
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 8
+  },
+  {
+   "namespace": "exact-search",
+   "n": 20,
+   "k": 9
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 0
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 1
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 2
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 3
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 4
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 5
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 6
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 7
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 8
+  },
+  {
+   "namespace": "exact-search",
+   "n": 100,
+   "k": 9
+  }
+ ]
+}

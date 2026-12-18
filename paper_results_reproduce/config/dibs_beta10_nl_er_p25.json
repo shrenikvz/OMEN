@@ -1,0 +1,9 @@
+{
+  "model": "nonlinear",
+  "n_particles": 30,
+  "steps": 3000,
+  "weighting": "empirical",
+  "hidden_layers": [5],
+  "obs_noise": 0.1,
+  "beta_linear": 10.0
+}

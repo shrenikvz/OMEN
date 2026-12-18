@@ -1,0 +1,506 @@
+{
+ "benchmark": "exact d=5",
+ "simulator": "nig linear, er_bern rho=0.3, raw data",
+ "cells": [
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 0
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 1
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 2
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 3
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 4
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 5
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 6
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 7
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 8
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 9
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 10
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 11
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 12
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 13
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 14
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 15
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 16
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 17
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 18
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 19
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 20
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 21
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 22
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 23
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 24
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 25
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 26
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 27
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 28
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 29
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 30
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 31
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 32
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 33
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 34
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 35
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 36
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 37
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 38
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 39
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 40
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 41
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 42
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 43
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 44
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 45
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 46
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 47
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 48
+  },
+  {
+   "namespace": "exact-test",
+   "n": 20,
+   "k": 49
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 0
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 1
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 2
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 3
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 4
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 5
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 6
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 7
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 8
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 9
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 10
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 11
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 12
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 13
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 14
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 15
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 16
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 17
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 18
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 19
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 20
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 21
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 22
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 23
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 24
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 25
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 26
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 27
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 28
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 29
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 30
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 31
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 32
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 33
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 34
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 35
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 36
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 37
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 38
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 39
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 40
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 41
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 42
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 43
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 44
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 45
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 46
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 47
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 48
+  },
+  {
+   "namespace": "exact-test",
+   "n": 100,
+   "k": 49
+  }
+ ]
+}

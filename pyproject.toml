@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omen"
+version = "0.1.0"
+description = "OMEN: an order-modular approach to meta-learned Bayesian causal discovery"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Shrenik Zinage" }]
+requires-python = ">=3.10,<3.13"
+classifiers = [
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Deliberately unversioned here.  The authoritative, fully pinned package set
+# lives in ``requirements.txt`` (a complete lockfile, direct + transitive) and
+# is what reproduces the published numbers.  These entries exist only so that
+# ``pip install -e .`` yields working imports of ``omen`` and of the SVI-DAG baseline;
+# install the lockfile first, then this package with ``--no-deps``:
+#
+#     pip install -r requirements.txt
+#     pip install -e . --no-deps
+#
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "networkx",
+    "tqdm",
+    "jax",
+    "jaxlib",
+    "flax",
+    "optax",
+    "h5py",
+]
+
+[project.optional-dependencies]
+# Baselines and the Sachs ground-truth loader.  Same caveat as above: use the
+# lockfile for reproduction.
+baselines = [
+    "dm-haiku",
+    "tensorflow-probability",
+    "ott-jax",
+    "cdt",
+    "igraph",
+    "imageio",
+]
+test = ["pytest"]
+
+# ``omen`` is in src/.  ``svidag`` is the SVI-DAG baseline, kept with the other
+# baselines; it is installed as a package because its runners import it by name.
+[tool.setuptools.package-dir]
+omen = "src/omen"
+svidag = "other_algorithms/codes_jax/svidag/svidag"
+
+[tool.setuptools]
+packages = ["omen", "svidag"]
+
+# NOTE: pytest configuration lives in ``pytest.ini`` (it takes precedence over
+# pyproject.toml, and pytest warns if both are present). Do not add a
+# [tool.pytest.ini_options] table here.

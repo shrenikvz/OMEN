@@ -1,0 +1,42 @@
+# ===========================================================================
+# OMEN conda environment -- GPU (NVIDIA, CUDA 12.4 family).
+#
+#     conda env create -f environment.yml
+#     conda activate omen
+#     pip install -r requirements-omen.txt
+#     pip install -e . --no-deps
+#     python scripts/check_env.py
+#
+# Or let setup_env.sh do all of that, choosing GPU or CPU for you:
+#
+#     bash setup_env.sh
+#
+# For a machine with no NVIDIA GPU, use environment-cpu.yml instead.
+#
+# Conda supplies only Python here; every package comes from pip.  The two
+# requirements files are a complete lockfile (direct and transitive
+# dependencies, exact versions), and packages resolved by conda from its own
+# channels would be different builds.
+# ===========================================================================
+name: omen
+
+channels:
+  - conda-forge
+
+dependencies:
+  # The paper's runs used Python 3.11.  pyproject.toml allows 3.10 to 3.12.
+  - python=3.11
+  - pip
+
+  - pip:
+      # Order matters: the base lock first, then the CUDA 12.4 wheels.
+      - -r requirements.txt
+      - -r requirements-cuda12.txt
+
+      # The repository itself (the package omen and the SVI-DAG baseline) is not installed
+      # here: "pip install -e ." reads pyproject.toml, whose dependencies
+      # carry no versions, so pip could replace a pinned package.  Install it
+      # once this environment exists, without dependencies:
+      #
+      #     pip install -r requirements-omen.txt
+      #     pip install -e . --no-deps

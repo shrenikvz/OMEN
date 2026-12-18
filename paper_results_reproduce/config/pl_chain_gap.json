@@ -1,0 +1,7 @@
+{
+  "script": "paper_results_reproduce/scripts/pl_chain_gap.py",
+  "restarts": 200,
+  "seed": 0,
+  "target": "uniform posterior over the Markov equivalence class of the 3-node chain 0-1-2",
+  "orders": "Plackett-Luce with 3 free scores"
+}

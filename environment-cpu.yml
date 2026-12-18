@@ -1,0 +1,28 @@
+# ===========================================================================
+# OMEN conda environment -- CPU only.
+#
+#     conda env create -f environment-cpu.yml
+#     conda activate omen-cpu
+#     pip install -r requirements-omen.txt
+#     pip install -e . --no-deps
+#     python scripts/check_env.py
+#
+# The same as environment.yml without requirements-cuda12.txt, so JAX runs on
+# CPU.  Use it on a machine with no NVIDIA GPU (the pinned CUDA 12.4 wheels do
+# not apply to Apple Silicon or AMD GPUs).
+#
+# On CPU, sampling from a trained OMEN model takes seconds per dataset, and
+# the paper's tables and figures can be regenerated from the stored results.
+# Meta-training and the baselines of the benchmark need a GPU.
+# ===========================================================================
+name: omen-cpu
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+
+  - pip:
+      - -r requirements.txt

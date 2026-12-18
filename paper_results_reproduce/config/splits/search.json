@@ -1,0 +1,93 @@
+{
+  "stage": "search",
+  "cells": [
+    {
+      "condition": "lin_er_p25",
+      "n": 100,
+      "rep": 100
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 100,
+      "rep": 101
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 100,
+      "rep": 102
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 100,
+      "rep": 103
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 1000,
+      "rep": 100
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 1000,
+      "rep": 101
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 1000,
+      "rep": 102
+    },
+    {
+      "condition": "lin_er_p25",
+      "n": 1000,
+      "rep": 103
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 100,
+      "rep": 100
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 100,
+      "rep": 101
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 100,
+      "rep": 102
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 100,
+      "rep": 103
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 1000,
+      "rep": 100
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 1000,
+      "rep": 101
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 1000,
+      "rep": 102
+    },
+    {
+      "condition": "nl_er_p25",
+      "n": 1000,
+      "rep": 103
+    },
+    {
+      "condition": "sachs",
+      "split": 0
+    },
+    {
+      "condition": "sachs",
+      "split": 1
+    }
+  ]
+}

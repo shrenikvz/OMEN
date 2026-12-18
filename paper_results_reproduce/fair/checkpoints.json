@@ -1,0 +1,38 @@
+{
+  "_comment": "Meta-learner checkpoints per (meta-training class, meta-training dimension). Paths are absolute or relative to the workspace ($OMEN_WORK, see paper_results_reproduce/paths.py). null = no checkpoint for that key. 'sachs' is the checkpoint used for the Sachs group (d = 11): the nonlinear p = 25 model.",
+  "omen": {
+    "linear_25": "results/meta_train/omen_linear_p25",
+    "nonlinear_25": "results/meta_train/omen_nonlinear_p25",
+    "sachs": "results/meta_train/omen_nonlinear_p25"
+  },
+  "bcnp": {
+    "linear_25": "results/meta_train/bcnp/bcnp_shared_linear_p25_nps200",
+    "nonlinear_25": "results/meta_train/bcnp/bcnp_shared_nonlinear_p25_nps200",
+    "sachs": "results/meta_train/bcnp/bcnp_shared_nonlinear_p25_nps200"
+  },
+  "avici": {
+    "linear_25": "results/meta_train/avici/avici_linear_p25",
+    "nonlinear_25": "results/meta_train/avici/avici_nonlinear_p25",
+    "sachs": "results/meta_train/avici/avici_nonlinear_p25"
+  },
+  "omen_abl_pl": {
+    "linear_25": "results/meta_train/abl_p25/abl_pl",
+    "nonlinear_25": null,
+    "sachs": null
+  },
+  "omen_abl_oi": {
+    "linear_25": "results/meta_train/abl_p25/abl_oi",
+    "nonlinear_25": null,
+    "sachs": null
+  },
+  "omen_abl_k1": {
+    "linear_25": "results/meta_train/abl_p25/abl_k1",
+    "nonlinear_25": null,
+    "sachs": null
+  },
+  "omen_abl_marginal": {
+    "linear_25": "results/meta_train/abl_p25/abl_marginal",
+    "nonlinear_25": null,
+    "sachs": null
+  }
+}

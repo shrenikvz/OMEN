@@ -1,0 +1,735 @@
+{
+  "selected": {
+    "svidag": {
+      "lin_p25": 2,
+      "nl_p25": 3,
+      "sachs": 0
+    },
+    "bayesdag": {
+      "lin_p25": 2,
+      "nl_p25": 2,
+      "sachs": 4
+    },
+    "dds": {
+      "lin_p25": 6,
+      "nl_p25": 6,
+      "sachs": 2
+    },
+    "bcd": {
+      "lin_p25": 2,
+      "nl_p25": 2,
+      "sachs": 2
+    },
+    "dibs": {
+      "lin_p25": 0,
+      "nl_p25": 0,
+      "sachs": 0
+    },
+    "bcnp": {
+      "lin_p25": 0,
+      "nl_p25": 0,
+      "sachs": 0
+    },
+    "avici": {
+      "lin_p25": 0,
+      "nl_p25": 0,
+      "sachs": 0
+    },
+    "omen": {
+      "lin_p25": 0,
+      "nl_p25": 0,
+      "sachs": 0
+    }
+  },
+  "details": {
+    "svidag": {
+      "lin_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.04478632166666667,
+            "se": 0.003119046908954325
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05170882416666667,
+            "se": 0.002382207716714228
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.04192604416666666,
+            "se": 0.00214284663927806
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05007871541666666,
+            "se": 0.0012475835537345322
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.04509305083333333,
+            "se": 0.0031701379581497995
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05186126541666666,
+            "se": 0.0023816547647734403
+          },
+          {
+            "config": 6,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.04233007145833333,
+            "se": 0.0022143290645198883
+          },
+          {
+            "config": 7,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05024551000000001,
+            "se": 0.001272365440934258
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "cpdag_entry_Brier"
+      },
+      "nl_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05193138193236338,
+            "se": 0.001680234586549049
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.053418476531189654,
+            "se": 0.0022466515967672867
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05264513186549874,
+            "se": 0.001983658187224322
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.050924130457123865,
+            "se": 0.0012648164285235706
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05355800833055468,
+            "se": 0.0023617918813348725
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05275459898045544,
+            "se": 0.001972207542444693
+          },
+          {
+            "config": 6,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05199635043111792,
+            "se": 0.001787274537097519
+          },
+          {
+            "config": 7,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.051064472947157685,
+            "se": 0.0012601100206536455
+          }
+        ],
+        "selected": 3,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      },
+      "sachs": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.1795318492699213,
+            "se": 0.015476613217137085
+          },
+          {
+            "config": 1,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.1801040359933196,
+            "se": 0.01636711793532096
+          },
+          {
+            "config": 2,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.19519710455011025,
+            "se": 0.004051485998892768
+          },
+          {
+            "config": 3,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.19616237751977542,
+            "se": 0.004125022778350501
+          }
+        ],
+        "selected": 0,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      }
+    },
+    "bayesdag": {
+      "lin_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06494163666666666,
+            "se": 0.0039076605401195275
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.09503002583333334,
+            "se": 0.0029882266971017657
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05319659020833334,
+            "se": 0.006316489235043968
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.07579735833333333,
+            "se": 0.0016521748767232222
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.07684156583333333,
+            "se": 0.0016794410333606869
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.07684156375000001,
+            "se": 0.001681325593567024
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "cpdag_entry_Brier"
+      },
+      "nl_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.0665644687499197,
+            "se": 0.00014263056467792528
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.15849905889544696,
+            "se": 0.0039293033460142705
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.04899255033199147,
+            "se": 0.003444739729978166
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.061034560404103336,
+            "se": 0.0021709312511792806
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06361110044189039,
+            "se": 0.0012062018930029759
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06666211291645179,
+            "se": 1.5306028673658036e-06
+          },
+          {
+            "config": 6,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06666169624976533,
+            "se": 1.662683406485586e-06
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      },
+      "sachs": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.16362729090866085,
+            "se": 9.090909522696531e-06
+          },
+          {
+            "config": 1,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.252337756264948,
+            "se": 0.006013455442899939
+          },
+          {
+            "config": 2,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15739824485137605,
+            "se": 0.014823873109713793
+          },
+          {
+            "config": 3,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.1451238910958004,
+            "se": 0.0015025455168853061
+          },
+          {
+            "config": 4,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.14339767742622989,
+            "se": 0.0060666499868350515
+          },
+          {
+            "config": 5,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.1636363727272736,
+            "se": 0.0
+          },
+          {
+            "config": 6,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.16362728181775088,
+            "se": 9.081818612741153e-06
+          }
+        ],
+        "selected": 4,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      }
+    },
+    "dds": {
+      "lin_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.08022636479166667,
+            "se": 0.007085148708405707
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.10281432333333335,
+            "se": 0.007004585283694149
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05479492770833333,
+            "se": 0.005996422020172141
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06189941145833334,
+            "se": 0.005875898264453072
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.07294460395833334,
+            "se": 0.004946167058751641
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.09494204375,
+            "se": 0.004143890563125515
+          },
+          {
+            "config": 6,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05320970354166666,
+            "se": 0.00548829745176494
+          },
+          {
+            "config": 7,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05828658291666666,
+            "se": 0.004775315717904009
+          }
+        ],
+        "selected": 6,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "cpdag_entry_Brier"
+      },
+      "nl_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.0750639973103236,
+            "se": 0.0075315702391752426
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.09736825766015728,
+            "se": 0.007481413710964721
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.055936362336171386,
+            "se": 0.003951067161663946
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06076241154299842,
+            "se": 0.004901609238748065
+          },
+          {
+            "config": 4,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06785515649280556,
+            "se": 0.006002438081409153
+          },
+          {
+            "config": 5,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.08936761555275102,
+            "se": 0.005422748522902173
+          },
+          {
+            "config": 6,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05411105237536832,
+            "se": 0.0036791000745603746
+          },
+          {
+            "config": 7,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.057718051864842475,
+            "se": 0.004089630453089882
+          }
+        ],
+        "selected": 6,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      },
+      "sachs": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15831597629320998,
+            "se": 0.015877349976716845
+          },
+          {
+            "config": 1,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.17515909989660933,
+            "se": 0.011985291291699075
+          },
+          {
+            "config": 2,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.13572691332556516,
+            "se": 0.0058998502526186325
+          },
+          {
+            "config": 3,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15145075055489082,
+            "se": 0.01875078545341627
+          },
+          {
+            "config": 4,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15650712743730022,
+            "se": 0.0008649358805028899
+          },
+          {
+            "config": 5,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.17695732205934125,
+            "se": 0.0017984323579194883
+          },
+          {
+            "config": 6,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.13787455427071654,
+            "se": 0.0038900364016234003
+          },
+          {
+            "config": 7,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.14313418667000508,
+            "se": 0.00760988589120859
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      }
+    },
+    "bcd": {
+      "lin_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 4,
+            "expected": 8,
+            "mean": 0.07500000000000001,
+            "se": 0.001521451548625461
+          },
+          {
+            "config": 1,
+            "scored": 4,
+            "expected": 8,
+            "mean": 0.07499917500000002,
+            "se": 0.0015211483688930933
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06081051,
+            "se": 0.0011108160477120254
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.066095589375,
+            "se": 0.002003663593936606
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "cpdag_entry_Brier"
+      },
+      "nl_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 4,
+            "expected": 8,
+            "mean": 0.06666666666666667,
+            "se": 0.0
+          },
+          {
+            "config": 1,
+            "scored": 4,
+            "expected": 8,
+            "mean": 0.0636671470809556,
+            "se": 0.0017942895966166427
+          },
+          {
+            "config": 2,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06133068934739366,
+            "se": 0.0008752143557514882
+          },
+          {
+            "config": 3,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.06299616520563754,
+            "se": 0.000983565517721726
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      },
+      "sachs": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15859428622628444,
+            "se": 0.006969013599801455
+          },
+          {
+            "config": 1,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.15535837287957843,
+            "se": 0.006474518123180574
+          },
+          {
+            "config": 2,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.14387248189578528,
+            "se": 0.007801418085866859
+          },
+          {
+            "config": 3,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.14979982692510213,
+            "se": 0.0065734544546466175
+          }
+        ],
+        "selected": 2,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      }
+    },
+    "dibs": {
+      "lin_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.05450827291666667,
+            "se": 0.0018044334135675342
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.08333333333333334,
+            "se": 0.006957923426763074
+          }
+        ],
+        "selected": 0,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "cpdag_entry_Brier"
+      },
+      "nl_p25": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.047379426053962115,
+            "se": 0.0012640485461780952
+          },
+          {
+            "config": 1,
+            "scored": 8,
+            "expected": 8,
+            "mean": 0.09934257700870741,
+            "se": 0.0055115408852819394
+          }
+        ],
+        "selected": 0,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      },
+      "sachs": {
+        "rows": [
+          {
+            "config": 0,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.13813048204647654,
+            "se": 4.3327460157088764e-05
+          },
+          {
+            "config": 1,
+            "scored": 2,
+            "expected": 2,
+            "mean": 0.34090909090909094,
+            "se": 0.03181818181818182
+          }
+        ],
+        "selected": 0,
+        "rule": "lowest mean primary metric among fully scored configurations",
+        "metric": "repo_dag_Brier"
+      }
+    }
+  }
+}

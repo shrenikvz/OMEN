@@ -1,0 +1,5 @@
+# Packages OMEN needs on top of requirements.txt and requirements-cuda12.txt:
+# h5py reads and writes the meta-training corpora (HDF5 shards).  Sampling
+# from a trained model does not need it.  Version as in the paper's
+# environment (paper_results_reproduce/envs/omen-jax.freeze.txt).
+h5py==3.16.0

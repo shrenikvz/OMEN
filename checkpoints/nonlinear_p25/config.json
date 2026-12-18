@@ -1,0 +1,37 @@
+{
+  "omen": {
+    "width": 512,
+    "num_heads": 8,
+    "ff_width": 1024,
+    "enc_layers": 4,
+    "dec_layers": 4,
+    "mix_components": 4,
+    "key_width": 64,
+    "dtype": "bfloat16",
+    "remat": true,
+    "attn_impl": "cudnn",
+    "order_conditional": true,
+    "parent_conditional": true
+  },
+  "train": {
+    "corpus": "nonlinear_p25",
+    "out": "omen_nonlinear_p25",
+    "steps": 31250,
+    "batch": 32,
+    "lr": 0.0001,
+    "weight_decay": 1e-05,
+    "warmup_frac": 0.1,
+    "clip": 1.0,
+    "n_min": 10,
+    "n_max": 1001,
+    "seed": 0,
+    "save_every_min": 20.0,
+    "val_every": 2000,
+    "val_datasets": 512,
+    "config": "{\"attn_impl\": \"cudnn\"}",
+    "no_standardize": false,
+    "loss": "joint",
+    "perm_samples": 8,
+    "max_minutes": 100000.0
+  }
+}
