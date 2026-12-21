@@ -1,5 +1,8 @@
 # OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery
 
+**Shrenik Zinage, Rosen Yu, Faez Ahmed**
+
+Massachusetts Institute of Technology
 
 Official implementation of **"OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery"**.
 
