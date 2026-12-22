@@ -1,10 +1,12 @@
 # OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery
 
-**Shrenik Zinage, Rosen Yu, Faez Ahmed**
+**Shrenik Zinage, Rosen Ting-Ying Yu, Faez Ahmed**
 
 Massachusetts Institute of Technology
 
-Official implementation of **"OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery"**.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.31767-b31b1b.svg)](https://arxiv.org/abs/2612.31767)
+
+Official implementation of **["OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery"](https://arxiv.org/abs/2612.31767)** (arXiv:2612.31767).
 
 > [!IMPORTANT]
 >
@@ -547,15 +549,18 @@ pytest -q paper_results_reproduce/fair/tests/test_fair_smoke.py -m slow -k "not 
 
 ## 📝 Citation
 
-The paper is not published yet. Until its entry is added here, please cite it as:
+If you use this code or the trained models, please cite [the paper](https://arxiv.org/abs/2612.31767):
 
 ```bibtex
 @misc{zinage2026omen,
-  title  = {OMEN: An Order-Modular Approach to Meta-Learned Bayesian
-            Causal Discovery},
-  author = {Zinage, Shrenik and Yu, Rosen and Ahmed, Faez},
-  year   = {2026},
-  note   = {Preprint}
+  title         = {OMEN: An Order-Modular Approach to Meta-Learned Bayesian
+                   Causal Discovery},
+  author        = {Zinage, Shrenik and Yu, Rosen Ting-Ying and Ahmed, Faez},
+  year          = {2026},
+  eprint        = {2612.31767},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.31767}
 }
 ```
 
